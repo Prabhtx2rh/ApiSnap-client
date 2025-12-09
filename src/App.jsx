@@ -110,7 +110,7 @@ export default function App() {
       setResponseData(null);
 
       const proxyRes = await fetch(
-        `${import.meta.env.VITE_API_BASE || "http://localhost:5000"}/proxy`,
+        `${import.meta.env.VITE_API_BASE || "https://apisnap-server.onrender.com"}`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
